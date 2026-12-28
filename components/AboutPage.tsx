@@ -8,18 +8,18 @@ const STACK = ['NESTJS', 'TYPESCRIPT', 'PYTHON', 'AWS', 'REACT NATIVE', 'POSTGRE
 
 const EXPERIENCE = [
   {
-    title: 'KUP studio  ·  Backend Engineer',
-    desc: '2026-02 — Present  ·  High-traffic adtech platform on NestJS / TypeScript / Prisma. PostgreSQL on AWS. Korean and English working environment.',
+    title: 'The Zoom Korea  ·  Backend Engineer',
+    desc: '2026-02 — Present  ·  Offerwall advertising, ad delivery, B2B coupon and reward backends with NestJS, TypeScript, Prisma, MySQL, Redis and AWS.',
     accent: 'bg-[var(--color-cat-infra)]',
   },
   {
-    title: 'Mobile Game Studio  ·  Game Developer',
-    desc: '2025 — 2026  ·  Real-time networking and mobile client engineering. React Native + native bridges.',
+    title: 'Kup Studio  ·  Full-stack Application Developer',
+    desc: '2025-02 — 2026-02  ·  Cross-platform social game: Godot client, Express.js / TypeScript REST APIs, Supabase and PostgreSQL.',
     accent: 'bg-[var(--color-up)]',
   },
   {
-    title: 'Blockchain Startup  ·  Frontend / App Engineer',
-    desc: '2024 — 2025  ·  Web3 integration, React Native client, wallet connection and on-chain data flows.',
+    title: 'Keypair  ·  Blockchain Mobile App Developer',
+    desc: '2022-08 — 2023-08  ·  React Native / Expo crypto wallet: Solana and EVM-compatible chain integration, iOS and Android releases.',
     accent: 'bg-[var(--color-cat-japan)]',
   },
 ]
@@ -37,7 +37,7 @@ const PROJECTS = [
   },
   {
     title: 'Korean ELW Options Bot',
-    desc: 'Kiwoom API integration. Options-surface analysis and execution engine. Candidate dataset for the master-thesis research line.',
+    desc: 'Kiwoom API integration. Options-surface analysis and execution engine.',
     accent: 'bg-[var(--color-cat-japan)]',
   },
 ]
@@ -49,18 +49,13 @@ const EDUCATION = [
     accent: 'bg-[var(--color-cat-infra)]',
   },
   {
-    title: 'M.S. Financial Engineering',
-    desc: 'University of Tsukuba — Tokyo Bunkyo evening campus  ·  Expected 2028-04  ·  Business Sciences (Finance) track. Targeting APAC hedge-fund quant after graduation.',
-    accent: 'bg-[var(--color-cat-japan)]',
-  },
-  {
     title: 'CFA Level 1',
-    desc: 'Targeting the February 2027 sitting  ·  Working through a 300-hour plan, writing up each topic as I go. Quantitative methods notes double as the theory layer under the trading bots.',
+    desc: 'Writing up each topic as I go. Quantitative methods notes double as the theory layer under the trading bots.',
     accent: 'bg-[var(--color-up)]',
   },
   {
     title: 'Languages',
-    desc: 'Korean — native    ·    English — business, interview-capable    ·    Japanese — JLPT N4 sat, result pending; N2 in progress, N1 target 2027',
+    desc: 'Korean — native    ·    English — business, interview-capable    ·    Japanese — JLPT N4 sat, result pending; studying for N2',
     accent: 'bg-[var(--color-cat-infra)]',
   },
   {
@@ -126,13 +121,12 @@ export default function AboutPage({ content }: Props) {
           {name}
         </h1>
         <p className="font-sans text-lg text-[var(--color-text-sub)]">
-          Backend Engineer · Quant Systems · Future Quant Researcher
+          Backend Engineer · Quant Systems
         </p>
         <p className="max-w-[680px] font-sans text-base leading-relaxed text-[var(--color-text-sub)]">
           Full-stack engineer with 3+ years across blockchain, mobile gaming, and adtech backend.
           Physics graduate turned quant: operates live crypto and Korean ELW options bots on AWS.
-          Preparing for M.S. in Financial Engineering at the University of Tsukuba (2028-04).
-          Relocating to Japan via Working Holiday visa in March 2027.
+          Interested in financial engineering and quantitative trading systems.
         </p>
         <a
           href="#contact"
@@ -176,8 +170,7 @@ export default function AboutPage({ content }: Props) {
           Let&apos;s talk
         </h2>
         <p className="max-w-[640px] font-sans text-base leading-relaxed text-[var(--color-text-sub)]">
-          Open to remote part-time and contract work that overlaps with finance, fintech, or trading
-          systems. Especially interested in conversations about the Tokyo / APAC remote scene.
+          Interested in conversations about finance, fintech, and trading systems.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 pt-2 font-sans text-sm">
           {email && (

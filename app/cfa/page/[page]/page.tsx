@@ -35,7 +35,7 @@ export default async function CfaPageNumber(props: { params: Promise<{ page: str
       initialDisplayPosts={initialDisplayPosts}
       pagination={pagination}
       title="CFA"
-      description="Studying for CFA Level 1, targeting the February 2027 sitting. Quantitative methods, ethics, and financial reporting notes as I work through the curriculum."
+      description="Studying for CFA Level 1. Quantitative methods, ethics, and financial reporting notes as I work through the curriculum."
     />
   )
 }

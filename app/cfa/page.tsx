@@ -6,7 +6,7 @@ const POSTS_PER_PAGE = 5
 
 export const metadata = genPageMetadata({
   title: 'CFA',
-  description: 'CFA Level 1 (2027년 2월 응시 목표) 준비 기록 — 퀀트 방법론, 윤리, 재무보고 노트',
+  description: 'CFA Level 1 공부 기록 — 퀀트 방법론, 윤리, 재무보고 노트',
 })
 
 export default async function CfaPage() {
@@ -24,7 +24,7 @@ export default async function CfaPage() {
       initialDisplayPosts={initialDisplayPosts}
       pagination={pagination}
       title="CFA"
-      description="Studying for CFA Level 1, targeting the February 2027 sitting. Quantitative methods, ethics, and financial reporting notes as I work through the curriculum."
+      description="Studying for CFA Level 1. Quantitative methods, ethics, and financial reporting notes as I work through the curriculum."
     />
   )
 }

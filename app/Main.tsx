@@ -99,7 +99,7 @@ const homeCopy: Record<
     japanese: '일본어',
     japaneseNote: '성적 대기 중 · N2 준비 중',
     cfa: 'CFA',
-    cfaNote: '2027-02 응시 목표',
+    cfaNote: '공부 중',
   },
   ja: {
     heroDesc:
@@ -114,7 +114,7 @@ const homeCopy: Record<
     japanese: '日本語',
     japaneseNote: '結果待ち · N2 準備中',
     cfa: 'CFA',
-    cfaNote: '2027-02 受験予定',
+    cfaNote: '勉強中',
   },
   en: {
     heroDesc:
@@ -129,7 +129,7 @@ const homeCopy: Record<
     japanese: 'Japanese',
     japaneseNote: 'Result pending · N2 in progress',
     cfa: 'CFA',
-    cfaNote: 'Level 1 · Feb 2027 sitting',
+    cfaNote: 'Level 1 · studying',
   },
 }
 

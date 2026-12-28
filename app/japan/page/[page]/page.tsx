@@ -35,7 +35,7 @@ export default async function JapanPageNumber(props: { params: Promise<{ page: s
       initialDisplayPosts={initialDisplayPosts}
       pagination={pagination}
       title="Japan"
-      description="Writing that connects Japanese language study, market context, and future Japan-facing fintech work."
+      description="Notes on Japanese language study and the Japanese market."
     />
   )
 }
